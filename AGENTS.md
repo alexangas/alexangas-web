@@ -8,6 +8,12 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Documentation lookup (MCP)
+
+- For anything Astro-related (APIs, config, integrations, content collections, routing, etc.), use the **astro-docs** MCP server (`search_astro_docs`) before relying on memory. Astro 7 is recent; verify APIs.
+- For all other libraries and frameworks, use the **context7** MCP server (resolve the library ID, then fetch docs).
+- If an MCP server is unavailable, fall back to the official docs links below.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build
