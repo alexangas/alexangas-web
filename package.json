@@ -1,18 +1,17 @@
 {
-  "name": "alexangas-web",
-  "private": true,
-  "description": "The personal web site for Alex Angas.",
-  "version": "3.0.0",
-  "author": "Alex Angas",
-  "homepage": "https://www.alexangas.com",
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/alexangas/alexangas-web.git"
-  },
+  "name": "alexangas-web-1",
   "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
   },
   "dependencies": {
+    "astro": "^7.4.14"
   }
 }
